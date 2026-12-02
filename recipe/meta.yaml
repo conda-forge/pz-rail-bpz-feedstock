@@ -1,14 +1,14 @@
 {% set name = "pz-rail-bpz" %}
-{% set version = "2.2.0" %}
-{% set python_min = "3.11" %}
+{% set version = "2.3.0" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pz_rail_bpz-{{ version }}.tar.gz
-  sha256: dcb0680bc8be6013b57688512efeaa92b7f8378b3015fe8d8e49cd9746d3e4ad
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pz_rail_bpz-{{ version }}.tar.gz
+  sha256: 4cf4cf6f2fcbcd6023b3f2cfa5cd8b5fa83153a111d7db6ca00c5812e3657fc1
 
 build:
   noarch: python
